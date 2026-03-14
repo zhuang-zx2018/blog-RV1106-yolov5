@@ -1,0 +1,7 @@
+/LockzhinerVisionModuleWorkSpace/LockzhinerVisionModule/Cpp_example/D10_yolov5/build/CMakeFiles/yolov5_main.dir
+/LockzhinerVisionModuleWorkSpace/LockzhinerVisionModule/Cpp_example/D10_yolov5/build/CMakeFiles/edit_cache.dir
+/LockzhinerVisionModuleWorkSpace/LockzhinerVisionModule/Cpp_example/D10_yolov5/build/CMakeFiles/rebuild_cache.dir
+/LockzhinerVisionModuleWorkSpace/LockzhinerVisionModule/Cpp_example/D10_yolov5/build/CMakeFiles/list_install_components.dir
+/LockzhinerVisionModuleWorkSpace/LockzhinerVisionModule/Cpp_example/D10_yolov5/build/CMakeFiles/install.dir
+/LockzhinerVisionModuleWorkSpace/LockzhinerVisionModule/Cpp_example/D10_yolov5/build/CMakeFiles/install/local.dir
+/LockzhinerVisionModuleWorkSpace/LockzhinerVisionModule/Cpp_example/D10_yolov5/build/CMakeFiles/install/strip.dir
