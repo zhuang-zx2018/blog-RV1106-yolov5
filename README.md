@@ -1,11 +1,6 @@
 # RV1106 YOLOv5 部署交付包
 
 本交付包提供了一套完整的 YOLOv5 目标检测算法在瑞芯微 RV1106（Lockzhiner 凌智核心板）模组上的部署方案，包含源码、RKNN 模型、上位机测试工具及详细的操作说明文档。
-交付包百度云网盘：
-
-通过网盘分享的文件：LockzhinerVisionModuleWorkSpace.7z
-链接: https://pan.baidu.com/s/1WtopdO_ds9UAELduXOk3Zg?pwd=mbba 提取码: mbba 
---来自百度网盘超级会员v8的分享
 
 
 ## 1. 文档阅读导航 (Reading Guide)
